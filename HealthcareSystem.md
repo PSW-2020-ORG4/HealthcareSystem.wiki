@@ -1,5 +1,3 @@
-# HealthcareSystem
-
 ## Demo
 [<img alt="Click to watch!" src="https://j.gifs.com/91J614.gif" width="500">](https://www.youtube.com/watch?v=CgkcbH9RLQU&ab_channel=NemanjaPualic)
 
