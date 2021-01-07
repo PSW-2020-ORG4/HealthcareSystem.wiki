@@ -6,10 +6,10 @@ Quick launch methods are currently provided for the Test environment (both will 
 - <b>PowerShell scripts</b><br>
   Scripts for launch (<i>pwa-up.ps1</i>) and shutdown (<i>pwa-down.ps1</i>) are in the repository root.
   - <i>Prerequisites:</i>  PowerShell, Docker, Docker Compose, .NET Core CLI, free port 8181 (or edit Compose file locally to change port)
-  - <i>Usage</i>:  <br>Launch: <code>.\pwa-up [-noDbBuild] [-noServiceBuild]</code>
+  - <i>Usage</i>:  <br><code>.\pwa-up [-noDbBuild] [-noServiceBuild]</code> for launch
   <br>Use the <code>-noDbBuild</code> flag if the Docker image for the initialized database has already been built and there have been no changes to the data model. It's recommended to use this whenever possible since building the database image currently slows down the launch significantly. 
   <br>Use the <code>-noServiceBuild</code> flag if the service Docker images have already been built and there have been no changes.
-  <br>Shutdown: <code>.\pwa-down [-rmi]</code>
+  <br><code>.\pwa-down [-rmi]</code> for shutdown
   <br>Use the <code>-rmi</code> flag to remove the service Docker images during shutdown.
 - <b>Docker Compose file</b> (<i>HealthcareSystem/docker-compose.pwa.yaml</i>)
   <br>If the PowerShell scripts are inconvenient, use the Compose file directly.
