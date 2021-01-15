@@ -2,7 +2,7 @@
 
 <i>Necessary components:</i> PatientWebApp, PatientService, UserService, NotificationService, FeedbackAndSurveyService, ScheduleService, database (MySQL for Development environment, Postgres for Test environment)
   
-Currently provided quick launch methods (both will run the PatientWebApp on port 8181):
+Currently provided quick launch methods (both will run the PatientWebApp on port 8585):
 - <b>PowerShell scripts</b><br>
   Scripts for launch (<i>pwa-up.ps1</i>) and shutdown (<i>pwa-down.ps1</i>) are in the repository root.
   - <i>Prerequisites:</i>  PowerShell, Docker, Docker Compose, .NET Core CLI, free port 8181 (or edit Compose file locally to change port)
