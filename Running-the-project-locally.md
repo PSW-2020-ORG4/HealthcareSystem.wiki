@@ -1,3 +1,11 @@
+## Local deployment
+
+Local deployment of the entire system via Docker Compose is available. It will run PatientWebApp on port 8181, IntegrationAdapters on port 8282, GraphicalEditorServer on port 5001, and an ISA project for showcasing the IntegrationAdapters functionalities on port 8383.
+- <i>Prerequisites:</i>  PowerShell, Docker, Docker Compose, .NET Core CLI
+- <i>Usage</i>:
+  - Directly with Compose. The Compose files are located in the <i>compose/local-deployment</i> folder. The HealthcareSystem solution needs to be built and published in order for the Docker images to build correctly.
+  - Via PowerShell scripts added for convenience. The launch script is <i>healthcaresystem-up.ps1</i>, and the shutdown script is <i>healthcaresystem-down.ps1</i>.
+
 ## PatientWebApp
 
 <i>Necessary components:</i> PatientWebApp, PatientService, UserService, NotificationService, FeedbackAndSurveyService, ScheduleService, database (MySQL for Development environment, Postgres for Test environment)
