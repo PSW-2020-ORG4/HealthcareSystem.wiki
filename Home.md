@@ -4,8 +4,9 @@ HealthcareSystem is a student project for the PSW course in 2020/2021 at FTN Nov
 - *IntegrationAdapters*, which provide integration with pharmacy systems. 
 
  
-## Demo
-[<img alt="Click to watch!" src="https://j.gifs.com/91J614.gif" width="500">](https://www.youtube.com/watch?v=CgkcbH9RLQU&ab_channel=NemanjaPualic)
+## Final demo
+[<img alt="Click to watch!" src="https://j.gifs.com/91J614.gif" width="500">](https://youtu.be/VnEMLith4wI)
+
 
 ## Try out the project
 
